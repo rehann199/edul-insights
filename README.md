@@ -4,7 +4,7 @@
 
 **An academic analytics dashboard that surfaces at-risk students, performance trends and suggested interventions.**
 
-### [Web demo: try it in the browser](https://fw-global-orpin.vercel.app/demos/edul-insights/index.html)
+### [Live link: try it in the browser](https://fw-global-orpin.vercel.app/demos/edul-insights/index.html)
 
 Python · Dash · Plotly · pandas · scikit-learn · SQLite
 
@@ -25,7 +25,7 @@ Python · Dash · Plotly · pandas · scikit-learn · SQLite
     <td><img src="assets/screenshots/edul-insights-interventions.webp" width="420" alt="Intervention recommendations table" /></td>
   </tr>
 </table>
-<sub>Screenshots are real captures of a local build running on fictional demo data.</sub>
+<sub>Screenshots are real captures of a local build running on fictional sample data.</sub>
 
 </div>
 
@@ -72,7 +72,7 @@ SQLite holds students, teachers, performance and attendance. A Faker-based gener
 
 ## Scope
 
-This is a demo build on fictional data, not a production system.
+This is a portfolio build on fictional data, not a production system.
 
 - **Risk flag is rule-based.** A student is at risk if average score is below 60% or attendance below 80%. The RandomForest model is trained on that same rule, so the High / Medium / Watch tier is a probability-based ranking, not independent prediction.
 - **Interventions are rule-based text**, not model output.

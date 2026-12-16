@@ -10,7 +10,7 @@ Edul-Insights chains synthetic data generation, feature engineering and supervis
 
 ### Data Generation
 
-Rather than rely on real student records (privacy risk), a Faker-based generator creates 500 realistic student profiles with 25 teachers, 148,000 performance records and 119,000 attendance logs. This allows demonstration without sensitive data.
+Rather than rely on real student records (privacy risk), a Faker-based generator creates 500 realistic student profiles with 25 teachers, 148,000 performance records and 119,000 attendance logs. This lets the dashboard be shown without sensitive data.
 
 ### Feature Engineering
 
@@ -50,10 +50,10 @@ The at-risk definition is a hard rule (avg < 60% OR attendance < 80%). This keep
 RandomForest is a simple, well-understood choice for tabular data of this size.
 
 **Synthetic Data**  
-Using Faker allows unencumbered demonstration and realistic complexity without privacy liability. Trade-off: model performance is validated on synthetic patterns, not real distributions. Real-world deployment would require retraining on actual school data.
+Using Faker allows realistic complexity without privacy liability. Trade-off: model performance is validated on synthetic patterns, not real distributions. Real-world deployment would require retraining on actual school data.
 
 **Version Pinning in requirements.txt**  
-requirements.txt pins older versions; the demo ran on newer ones and loaded the pickles with a version warning.
+requirements.txt pins older versions; this build ran on newer ones and loaded the pickles with a version warning.
 
 ## Results
 

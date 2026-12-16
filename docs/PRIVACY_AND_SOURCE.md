@@ -6,7 +6,7 @@ This repository contains a portfolio build of the Edul-Insights dashboard. **All
 
 - **Synthetic Records:** 500 students, 25 teachers, 148,000 performance entries and 119,000 attendance logs are algorithmically generated and do not represent actual individuals or institutions.
 - **Local Execution:** The dashboard runs locally with SQLite and uses no backend services. The page loads fonts and icons from public CDNs.
-- **Demo Scenario:** The application is designed for exploration and evaluation. It does not connect to real school information systems or student records.
+- **Scope:** The application is designed for exploration and evaluation. It does not connect to real school information systems or student records.
 
 ## Source Code
 
@@ -14,7 +14,7 @@ The source code for this repository is private and owned by the original develop
 
 ## Screenshots
 
-All screenshots in this repository display synthetic demo data. Users may view and link to screenshots but may not copy, redistribute or modify them without permission.
+All screenshots in this repository display synthetic sample data. Users may view and link to screenshots but may not copy, redistribute or modify them without permission.
 
 ## Third-Party Libraries and Licenses
 
@@ -34,7 +34,7 @@ All third-party libraries are used under their respective open-source licenses (
 ## Model Artifacts
 
 Trained RandomForest models are stored as pickled objects in `saved_models/`. These models:
-- Are trained on synthetic data for portfolio demonstration.
+- Are trained on synthetic data for this portfolio.
 - Do not represent real predictive patterns in educational data.
 - Should not be deployed to production without retraining on actual institutional data and validation by domain experts.
 

@@ -50,13 +50,13 @@ Categorical axes require explicit ordering in interactive charting libraries. De
 ## Challenge 4: Synthetic Data Versioning and Compatibility
 
 **Problem**  
-The pickled RandomForest models were saved with an older scikit-learn version than the one used to run the demo, causing deserialization warnings.
+The pickled RandomForest models were saved with an older scikit-learn version than the one used to run it here, causing deserialization warnings.
 
 **Root Cause**  
-Pickles are tied to the scikit-learn version. requirements.txt pins older versions, but the demo environment used newer packages.
+Pickles are tied to the scikit-learn version. requirements.txt pins older versions, but the local environment used newer packages.
 
 **Solution**  
-Ran the demo in an isolated virtual environment and accepted the version warning on load. Retraining with the target scikit-learn version, or a format-stable export, would be the cleaner fix.
+Ran the app in an isolated virtual environment and accepted the version warning on load. Retraining with the target scikit-learn version, or a format-stable export, would be the cleaner fix.
 
 **Learning**  
 Pickle-based model persistence is environment-fragile across scikit-learn versions.
