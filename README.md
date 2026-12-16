@@ -4,6 +4,8 @@
 
 **An academic analytics dashboard that surfaces at-risk students, performance trends and suggested interventions.**
 
+### [Web demo: try it in the browser](https://fw-global-orpin.vercel.app/demos/edul-insights/index.html)
+
 Python · Dash · Plotly · pandas · scikit-learn · SQLite
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
@@ -68,7 +70,7 @@ SQLite holds students, teachers, performance and attendance. A Faker-based gener
 - Consistent presentation layer: shared chart styling helper, DataTable theme and a CSS asset file.
 - Fixes to the original build: an invalid histogram argument, grade ordering, and the missing risk-level column. See [docs/ENGINEERING_CHALLENGES.md](docs/ENGINEERING_CHALLENGES.md).
 
-## Status & Scope
+## Scope
 
 This is a demo build on fictional data, not a production system.
 
